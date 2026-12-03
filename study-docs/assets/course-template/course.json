@@ -1,0 +1,33 @@
+{
+  "id": "study-measurement-demo-v1",
+  "title": "从两条温度记录读懂数据",
+  "short_title": "温度记录",
+  "description": "从两条带时间的温度记录开始, 算出变化与平均变化率.",
+  "intro": "从两次读数开始, 读懂一张表, 手算一次变化, 再用程序核对你的答案.",
+  "reading_hint": "先读导读, 知道两条记录能回答什么问题.",
+  "home_meta": ["1 个配套实验", "零基础起步"],
+  "footer": "温度记录 · 中文自学讲义",
+  "edition": "可复用模板示例",
+  "graduation": "rate",
+  "chapters": [
+    {
+      "id": "readings",
+      "file": "00_readings.md",
+      "number": "00",
+      "title": "先读懂两条记录",
+      "group": "导读",
+      "summary": "区分读数, 温差和时间间隔, 学会核对原始记录.",
+      "theme": "start",
+      "figure_styles": ["offline"]
+    },
+    {
+      "id": "rate",
+      "file": "01_rate.md",
+      "number": "01",
+      "title": "手算并验证平均变化率",
+      "group": "运行",
+      "summary": "用一组具体数字算出平均变化率, 再用 Python 验证.",
+      "theme": "math"
+    }
+  ]
+}

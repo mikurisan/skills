@@ -1,0 +1,22 @@
+<section class="chapter" id="$id" data-title="$number · $title"$figure_style>
+  $hero
+    <div class="reading-container">
+      <nav class="breadcrumb" aria-label="当前位置">
+        <a href="../index.html">$short_title</a>
+        <span aria-hidden="true"> / </span><span>$title</span>
+      </nav>
+      <p class="chapter-eyebrow">$group</p>
+      $title_heading
+      <p class="chapter-goal">$summary</p>
+      <a class="hero-action" href="#$id-overview">开始阅读<span aria-hidden="true">↗</span></a>
+      <div class="chapter-meta">
+        <span>第 $number 单元</span><span>$section_count 个小节</span><span>阅读 · 练习 · 自查</span>
+      </div>
+    </div>
+  </header>
+  <div class="chapter-content reading-container">
+    <h2 id="$id-overview"><a class="heading-anchor" href="#$id-overview">概览</a></h2>
+    $body
+  </div>
+</section>
+<nav class="chapter-pagination reading-container" aria-label="章节翻页">$pagination</nav>

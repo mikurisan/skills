@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" fill="none">
+  <defs>
+    <linearGradient id="flow" x1="0" y1="190" x2="514" y2="55" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#86aecf" stop-opacity="0"/>
+      <stop offset=".32" stop-color="#79a4cf"/>
+      <stop offset=".69" stop-color="#497fb4"/>
+      <stop offset="1" stop-color="#8bb4d6"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#flow)">
+    <path d="M-20 169C83 174 161 213 232 145S334 7 421 24C460 32 496 41 540 29
+             C488 49 454 45 413 40C335 30 299 109 237 153S99 183-20 169Z"/>
+    <path d="M-20 179C85 181 166 216 242 157S338 46 415 50C462 53 491 61 540 43
+             C492 70 450 71 411 69C337 65 306 123 247 166S101 194-20 179Z"/>
+    <path d="M-20 191C91 186 174 222 252 171S348 78 414 80C465 82 497 76 540 58
+             C493 88 454 98 415 98C346 98 317 140 257 178S107 202-20 191Z"/>
+  </g>
+</svg>

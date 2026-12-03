@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="${description}">
+<meta name="color-scheme" content="light">
+<title>${title} · ${site_title}</title>
+<link rel="stylesheet" href="${prefix}assets/katex/katex.min.css">
+<link rel="stylesheet" href="${prefix}assets/fonts.css" media="not all" id="web-fonts">
+<link rel="stylesheet" href="${prefix}assets/style.css">
+<script defer src="${prefix}assets/search-index.js"></script>
+<script defer src="${prefix}assets/app.js"></script>
+</head>
+<body data-chapter="${current_id}" data-root="${prefix}">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="topbar"><div class="nav-content"><div class="documentation-title"><button type="button" id="menu-toggle" aria-label="切换学习目录" aria-controls="sidebar" aria-expanded="false">${navigator_icon}</button><a href="${prefix}index.html">文档</a></div><div class="documentation-actions">${position_markup}<button type="button" id="print-button" aria-label="${print_label}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7V2.5h10V7M5 14H3V7h14v7h-2M5 11.5h10v6H5zM14 9h1"/></svg><span>${print_label}</span></button></div></div></header>
+<aside class="sidebar" id="sidebar" aria-label="学习目录">
+<a class="course-home" href="${prefix}index.html">${course_title}</a>
+<div class="search-field"><label class="search-label sr-only" for="search">搜索全部章节与知识点</label><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg><input type="search" id="search" placeholder="筛选章节与知识点" autocomplete="off" aria-keyshortcuts="Meta+k Control+k"><kbd aria-hidden="true">⌘ K</kbd></div>
+<div class="search-results" id="search-results" aria-live="polite"></div>
+<nav class="toc" aria-label="章节">${navigation}</nav>
+<div class="side-progress"><span id="completion-text">学习进度</span><progress id="completion" max="${chapter_count}" value="0" aria-label="学习单元完成进度"></progress><span>勾选章末自查后保存在本机浏览器</span></div>
+</aside>
+<button type="button" class="sidebar-backdrop" aria-label="关闭学习目录" hidden></button>
+<div class="page">
+<main id="main">
+${content}
+<footer><span>${footer}<br>${edition}</span><a href="${prefix}index.html" class="back-top">返回课程目录 ↑</a></footer>
+</main></div>
+</body></html>

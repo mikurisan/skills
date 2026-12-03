@@ -1,0 +1,190 @@
+{
+  "id": "unified-teleop-study-023a9a2",
+  "title": "人形机器人遥操作",
+  "site_title": "人形机器人遥操作自学讲义",
+  "short_title": "Unified Teleop",
+  "description": "面向零机器人基础读者的 Unified Teleop 中文自学讲义：环境、场景、原理、源码与可运行练习。",
+  "intro": "从一个动作、一组数字开始，读懂这套仓库怎样根据人的动作计算机器人的 reference。",
+  "home_meta": [
+    "6 个配套实验",
+    "零基础起步"
+  ],
+  "reading_hint": "先读导读，选一条适合你设备条件的学习路线。",
+  "footer": "UNIFIED TELEOP · 中文自学讲义",
+  "edition": "基于 023a9a2 / 2026-11-12 核对",
+  "graduation": "troubleshooting",
+  "units_intro": "按顺序学习，或选择感兴趣的章节。每章包含讲解、练习和自查，学习进度会保存在当前浏览器。",
+  "source_line_hint": "点击行号可定位并分享对应位置。",
+  "source_root": "..",
+  "publish": [
+    "labs",
+    "references/source-audit.json",
+    "verification/validation.md",
+    "verification/vm-results.json"
+  ],
+  "chapters": [
+    {
+      "id": "start",
+      "file": "00_start.md",
+      "number": "00",
+      "title": "学习路线与阅读方法",
+      "group": "导读",
+      "summary": "选择适合自己的学习路线, 认清仓库的职责和学习方法.",
+      "theme": "start"
+    },
+    {
+      "id": "map",
+      "file": "01_map.md",
+      "number": "01",
+      "title": "仓库全景与数据流",
+      "group": "全景",
+      "summary": "沿着一次动作追踪数据流 (data flow), 认识各部分怎样配合.",
+      "theme": "map"
+    },
+    {
+      "id": "offline",
+      "file": "02_offline.md",
+      "number": "02",
+      "title": "遥操作数据流的离线实验",
+      "group": "运行",
+      "summary": "用三个离线实验, 理解位姿转换, 机器人目标的排列与超时后的恢复条件.",
+      "theme": "offline"
+    },
+    {
+      "id": "environment",
+      "file": "03_environment.md",
+      "number": "03",
+      "title": "实时主线环境配置",
+      "group": "运行",
+      "summary": "逐步安装 ROS 2, Python 依赖, PC Service 和原生 SDK, 并逐层验证.",
+      "theme": "environment"
+    },
+    {
+      "id": "pico",
+      "file": "04_pico.md",
+      "number": "04",
+      "title": "只看 PICO 采集",
+      "group": "运行",
+      "summary": "先观察人体, 手和控制器, 逐层确认采集链路.",
+      "theme": "pico"
+    },
+    {
+      "id": "fullbody",
+      "file": "05_fullbody.md",
+      "number": "05",
+      "title": "RP1 全身与 ZMQ",
+      "group": "运行",
+      "summary": "运行 RP1 全身重定向 (retargeting), 观察模型并订阅 ROS / ZMQ 输出.",
+      "theme": "fullbody"
+    },
+    {
+      "id": "advanced",
+      "file": "06_advanced.md",
+      "number": "06",
+      "title": "录制与进阶分支",
+      "group": "运行",
+      "summary": "学习动作录制 (recording), SOMA, 双臂与 deploy 场景的使用条件.",
+      "theme": "advanced"
+    },
+    {
+      "id": "math",
+      "file": "07_math.md",
+      "number": "07",
+      "title": "够用的数学与物理",
+      "group": "原理",
+      "summary": "沿着手的位置与移动, 学会单位, 向量, 数组, 角度, 速度和误差的基本计算.",
+      "theme": "math"
+    },
+    {
+      "id": "coordinates",
+      "file": "08_coordinates.md",
+      "number": "08",
+      "title": "坐标、旋转与位姿",
+      "group": "原理",
+      "summary": "理解坐标系 (coordinate frame), 四元数 (quaternion) 与变换, 亲手核对仓库的转换规则.",
+      "theme": "coordinates"
+    },
+    {
+      "id": "kinematics",
+      "file": "09_kinematics.md",
+      "number": "09",
+      "title": "FK、IK 与雅可比",
+      "group": "原理",
+      "summary": "从两段手臂理解 FK, IK 与小步调整, 再运行并读懂 RP1 的 FK 输出.",
+      "theme": "kinematics"
+    },
+    {
+      "id": "retarget",
+      "file": "10_retarget.md",
+      "number": "10",
+      "title": "全身重定向与 GMR",
+      "group": "原理",
+      "summary": "沿着一次抬手理解对齐, 比例, 映射与 IK, 用离线实验验证高度策略.",
+      "theme": "retarget"
+    },
+    {
+      "id": "arms",
+      "file": "11_arms.md",
+      "number": "11",
+      "title": "双臂与坐标标定",
+      "group": "原理",
+      "summary": "从两只手的目标出发, 理解双臂映射, 标定 (calibration) 与锁定关节.",
+      "theme": "arms"
+    },
+    {
+      "id": "realtime",
+      "file": "12_realtime.md",
+      "number": "12",
+      "title": "实时系统与监督",
+      "group": "原理",
+      "summary": "用数据年龄 (data age) 解释实时性, 理解停止输出与重新启用.",
+      "theme": "realtime"
+    },
+    {
+      "id": "transport",
+      "file": "13_transport.md",
+      "number": "13",
+      "title": "ROS 2 与 ZeroMQ",
+      "group": "原理",
+      "summary": "对照消息的 data contract, 掌握 ROS 2 QoS 与 ZeroMQ PUB / SUB.",
+      "theme": "transport"
+    },
+    {
+      "id": "source",
+      "file": "14_source.md",
+      "number": "14",
+      "title": "源码阅读与修改练习",
+      "group": "掌握",
+      "summary": "按执行路径阅读源码, 通过小练习形成自己的系统地图.",
+      "theme": "source"
+    },
+    {
+      "id": "troubleshooting",
+      "file": "15_troubleshooting.md",
+      "number": "15",
+      "title": "排错与毕业任务",
+      "group": "掌握",
+      "summary": "按症状定位问题, 用综合任务检验自己的掌握程度.",
+      "theme": "troubleshooting",
+      "progress_key": "graduation"
+    },
+    {
+      "id": "references",
+      "file": "16_references.md",
+      "number": "16",
+      "title": "出处与验证边界",
+      "group": "证据",
+      "summary": "查阅一手资料, 代码依据, 验证结果与未验证的边界.",
+      "theme": "references"
+    },
+    {
+      "id": "glossary",
+      "file": "17_glossary.md",
+      "number": "17",
+      "title": "专业名词速查",
+      "group": "速查",
+      "summary": "遇到陌生术语时, 查阅白话解释及其在本仓库中的含义.",
+      "theme": "glossary"
+    }
+  ]
+}

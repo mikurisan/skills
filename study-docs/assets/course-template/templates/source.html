@@ -1,0 +1,18 @@
+<nav class="breadcrumb" aria-label="当前位置">
+  <a href="${prefix}index.html">$short_title</a>
+  <span aria-hidden="true"> / </span><span>源码预览</span>
+</nav>
+<section class="chapter source-preview" data-source-path="$source_path">
+  <p class="chapter-eyebrow">源码预览</p>
+  <h1>$filename</h1>
+  <p class="source-path"><code>$source_path</code></p>
+  <p class="small">$line_count 行 · $source_line_hint</p>
+  <nav class="source-backlinks" aria-label="返回引用章节"><span>返回讲义</span>$backlinks</nav>
+  <div class="code-block source-code">
+    <div class="code-head">
+      <span>$language</span>
+      <button type="button" class="copy-code" aria-label="复制完整源码">复制源码</button>
+    </div>
+    <pre aria-label="$source_path 源码"><code>$numbered</code></pre>
+  </div>
+</section>
