@@ -1,0 +1,7 @@
+# In-place builds of the template course stay out of the skill repository.
+study-docs/assets/course-template/index.html
+study-docs/assets/course-template/pages/
+study-docs/assets/course-template/sources/
+study-docs/assets/course-template/assets/search-index.js
+study-docs/assets/course-template/verification/*.png
+study-docs/assets/course-template/verification/*.json

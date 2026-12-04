@@ -9,6 +9,7 @@
   "footer": "温度记录 · 中文自学讲义",
   "edition": "可复用模板示例",
   "graduation": "rate",
+  "publish": ["labs"],
   "chapters": [
     {
       "id": "readings",
@@ -26,8 +27,26 @@
       "number": "01",
       "title": "手算并验证平均变化率",
       "group": "运行",
-      "summary": "用一组具体数字算出平均变化率, 再用 Python 验证.",
+      "summary": "用一组具体数字算出平均变化率, 再用实验脚本验证.",
       "theme": "math"
+    },
+    {
+      "id": "sources",
+      "file": "02_sources.md",
+      "number": "02",
+      "title": "出处与验证边界",
+      "group": "证据",
+      "summary": "把每个结论连到记录, 公式或运行结果, 分清已验证和待验证.",
+      "theme": "references"
+    },
+    {
+      "id": "glossary",
+      "file": "03_glossary.md",
+      "number": "03",
+      "title": "名词速查",
+      "group": "速查",
+      "summary": "遇到陌生术语时, 查白话解释和它在讲义中的位置.",
+      "theme": "glossary"
     }
   ]
 }
